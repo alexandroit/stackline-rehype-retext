@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/rehype-retext/)** | **[npm](https://www.npmjs.com/package/@stackline/rehype-retext)** | **[Issues](https://github.com/alexandroit/stackline-rehype-retext/issues)** | **[Repository](https://github.com/alexandroit/stackline-rehype-retext)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.3`
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/rehype-retext@1.0.2` |
+| Package | `@stackline/rehype-retext@1.0.3` |
 | API target | `rehype-retext@3.0.2` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `MIT` |
